@@ -1,0 +1,15 @@
+node_modules/
+.env
+.DS_Store
+avaya-reference/
+venv/
+.venv/
+__pycache__/
+*.pyc
+logs/
+.env.*
+!.env.example
+
+/server.js
+/package.json
+/package-lock.json
